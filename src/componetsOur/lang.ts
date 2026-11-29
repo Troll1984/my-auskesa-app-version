@@ -1,6 +1,6 @@
 
 export const translations = {
-  uk: {  
+  uk: {     
    btnVideo: 'Навчальне відео ',
    Support: '💖 Підтримати проєкт',
    savetempletes: '🗂️ Мої аскези',
@@ -8,7 +8,7 @@ export const translations = {
    return: '↩️ Назад', 
    contacts: '📬 Контакти', 
    templetes: '📚 Шаблони аскез', 
-   Subscrip: '💎 Підписки та додаткові можливості', 
+   Subscrip: '💎 Підписки та керування обліковим записом', 
    comment: '💬 Коментарі',
    aboutapp: 'ℹ️ Про додаток',
    menu: 'Меню',
@@ -64,7 +64,7 @@ export const translations = {
     return: '↩️ Back',
     contacts: '📬 Contact', 
     templetes: '📚 Askeza Templates', 
-    Subscrip: '💎 Subscriptions & Additional Features',
+    Subscrip: '💎 Subscriptions & Account Management',
     comment: '💬 Comments',
     aboutapp: 'ℹ️ About the App',
     menu: 'Menu',
@@ -115,7 +115,7 @@ export const translations = {
   nl: {
     Support: '💖 Steun het project',  btnVideo: 'Educatieve video ',
   savetempletes: '🗂️ Mijn uitdagingen', Develop: '👨‍💻 Ontwikkelaar van Askeza', return: '↩️ Terug', contacts: '📬 Contact',  
-  templetes: '📚 Askeza-sjablonen',  Subscrip: '💎 Abonnementen & extra functies', 
+  templetes: '📚 Askeza-sjablonen',  Subscrip: '💎 Abonnementen & Accountbeheer', 
   comment: '💬 Reacties', aboutapp: 'ℹ️ Over de app', menu: 'Menu',  politics: 'Privacy & Regels', 
   MyAccount:  'Mijn account', titleAscetic: 'Askeza', Description: 'Beschrijving', Duration: 'Duur', 
   Result: 'Verwacht resultaat', BeginBtn: 'Start nu', RegOpen: 'Inloggen', Main: 'Home', Example: 'Voorbeeld', 

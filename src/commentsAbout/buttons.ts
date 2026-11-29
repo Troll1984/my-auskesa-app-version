@@ -12,6 +12,8 @@ const blockMenu = document.querySelector<HTMLElement>('.block-menu');
 const Subscrip = document.querySelector<HTMLElement>('.Subscrip');
 const btnSupport = document.querySelector<HTMLButtonElement>('.btn-support');
 const donatBlock = document.querySelector<HTMLElement>('.donat-block');
+const subscrip = document.querySelector<HTMLElement>('.subscrip');
+const btnSub = document.querySelector<HTMLButtonElement>('.btn-sub');
 
 btnSupport?.addEventListener('click', () => {
      if(!donatBlock) return;  
@@ -19,8 +21,20 @@ btnSupport?.addEventListener('click', () => {
 })
 
 Subscrip?.addEventListener('click', () => {
-    alert('Цей розділ перебуває в розробці.');
+     if(!subscrip || !blockMenu) return;  
+    subscrip.style.display = 'flex';
+    blockMenu.style.display = 'none';    
 })
+btnSub?.addEventListener('click', () => {
+     if(!subscrip || !blockMenu) return;
+    subscrip.style.display = 'none';
+    blockMenu.style.display = 'flex';
+})
+subscrip?.addEventListener('click', () => {
+    alert('Цей розділ перебуває у розробці')
+})
+
+
 //Звуки
 const backSound = new Audio(sound4);
 backSound.volume = 0.9;
