@@ -1,4 +1,4 @@
-import sound3 from '../assets/sound/sound-3.mp3';
+
 export const translations = {
   uk: {  
    btnVideo: 'Навчальне відео ',
