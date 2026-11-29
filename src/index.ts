@@ -1,4 +1,5 @@
 import '@fortawesome/fontawesome-free/css/all.min.css';
+import 'flag-icons/css/flag-icons.min.css';
 import './style.scss'
 import { datePicker } from './componetsIndex/calendar';
 import { asceticTemplates, templateStorageKey } from './componetsExample/templateAscesa';
